@@ -1,4 +1,4 @@
-**Project #2**
+# Project #2
 
 • Implement the first piece of your compiler: the scanner
 • Use a deterministic finite state automaton (FSA) to define a regular language
